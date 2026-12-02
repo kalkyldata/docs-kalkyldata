@@ -3,22 +3,30 @@
 //
 
 // Brand
-$kl-primary: #2563eb;
-$kl-primary-dark: #1d4ed8;
+$kl-primary: #0b5c80;
+$kl-primary-dark: #084a68;
+$kl-accent: #ffc629;
+$kl-accent-ink: #1b1400;
+$kl-deep: #12303f;
 
 // Text
-$kl-text: #172033;
-$kl-text-muted: #64748b;
+$kl-text: #0f1a24;
+$kl-text-muted: #4a5b69;
 
 // Surfaces
-$kl-background: #ffffff;
-$kl-background-subtle: #f8fafc;
+$kl-background: #f3f6f8;
+$kl-background-subtle: #e9eff3;
 $kl-surface: #ffffff;
 
 // Borders
-$kl-border: #e2e8f0;
+$kl-border: #d5dee5;
 
 // Status
 $kl-success: #16a34a;
 $kl-warning: #d97706;
 $kl-danger: #dc2626;
+
+// Typography
+$kl-font: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+$body-font-family: $kl-font;
+$body-heading-font-family: $kl-font;
