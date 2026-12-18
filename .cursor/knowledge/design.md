@@ -39,6 +39,6 @@ Manualen är lite luftigare än appens täta paneler, men samma skala.
 
 ## Ram
 
-Sidhuvudet visar märket från kalkyldata.se och namnet **Kalkyldata**. Märket ligger i `assets/images/kalkyldata-mark.svg` och ritas av `_includes/title.html`.
+Sidhuvudet visar märket från kalkyldata.se och namnet **Kalkyldata**. Märket är 18 px, namnet 15 px, samma mått som appens sidhuvud. Märket ligger i `assets/images/kalkyldata-mark.svg` och ritas av `_includes/title.html`.
 
 Sökfältet säger **Sök i dokumentationen**. Sidfoten pekar på appen, support och villkor. Länken **Öppna Kalkyldata** ligger i sidhuvudet.

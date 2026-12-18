@@ -10,20 +10,34 @@
 
 .site-title,
 .site-button {
-  font-weight: 600;
+  font-weight: 500;
+}
+
+.site-header {
+  min-height: 2.75rem;
+  height: 2.75rem;
+  max-height: 2.75rem;
 }
 
 .site-title {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
 }
 
 .site-logo-mark {
-  width: 1.5rem;
-  height: 1.5rem;
-  border-radius: 0.35rem;
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
   flex-shrink: 0;
+}
+
+.kd-nav-footer {
+  margin: 0;
+  color: $kl-text-muted;
 }
 
 .kd-footer {
