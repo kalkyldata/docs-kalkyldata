@@ -1,58 +1,90 @@
 //
-// Kalkyldata documentation custom styles
-// Temporary styles - refine against the official style guide
+// Kalkyldata help, news, guides and manual.
+// Type and color follow kalkyldata.se. Tokens live in setup.scss.
 //
 
 .main-content {
-  max-width: 900px;
+  max-width: 46rem;
+  font-size: $kl-text-body;
+}
+
+.site-title,
+.site-button {
+  font-weight: 600;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.main-content h5,
+.main-content h6 {
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .main-content h1 {
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  line-height: 1.15;
+  line-height: 1.2;
 }
 
 .main-content h2 {
-  margin-top: 3rem;
-  margin-bottom: 1rem;
-  font-weight: 650;
+  margin-top: 2.25rem;
+  margin-bottom: 0.75rem;
   line-height: 1.3;
 }
 
 .main-content h3 {
-  margin-top: 2rem;
-  margin-bottom: 0.75rem;
-  font-weight: 650;
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
 }
 
 .main-content p,
 .main-content li {
-  line-height: 1.7;
+  line-height: 1.6;
+}
+
+.main-content pre,
+.main-content code {
+  font-family: $kl-font-mono;
 }
 
 .main-content pre {
   border: 1px solid $kl-border;
-  border-radius: 8px;
+  border-radius: $kl-radius;
+}
+
+.main-content a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
 }
 
 .main-content blockquote {
-  border-left: 4px solid $kl-primary;
-  background: $kl-background-subtle;
+  border-left: 3px solid $kl-text;
+  background: $kl-sidebar;
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
+  border-radius: 0 $kl-radius $kl-radius 0;
 }
 
-.nav-list .nav-list-item > .nav-list-link {
-  border-radius: 6px;
+.main-content .note,
+.main-content .warning,
+.main-content .important {
+  border-radius: $kl-radius;
+}
+
+.nav-list .nav-list-link {
+  font-size: $kl-text-ui;
+  border-radius: 0.5rem;
 }
 
 .nav-list .nav-list-item > .nav-list-link:hover {
-  background: $kl-background-subtle;
+  background: $kl-hover;
 }
 
 .search-input {
-  border-radius: 8px;
+  border-radius: $kl-radius;
+  font-size: $kl-text-ui;
 }
 
 .kalkyl-overview {
@@ -65,9 +97,8 @@
   max-width: 1400px;
   height: auto;
   margin: 0 auto;
-  border: 1px solid #d9dee5;
-  border-radius: 8px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid $kl-border;
+  border-radius: $kl-radius;
 }
 
 .kalkyl-rabattbrev {
@@ -79,9 +110,8 @@
   width: auto;
   max-width: 100%;
   height: auto;
-  border: 1px solid #d9dee5;
-  border-radius: 8px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid $kl-border;
+  border-radius: $kl-radius;
 }
 
 .kalkyl-snabbsok {
@@ -93,9 +123,8 @@
   width: 100%;
   max-width: 900px;
   height: auto;
-  border: 1px solid #d9dee5;
-  border-radius: 8px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid $kl-border;
+  border-radius: $kl-radius;
 }
 
 @import "landing";

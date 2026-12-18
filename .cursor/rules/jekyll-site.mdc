@@ -1,0 +1,17 @@
+---
+description: Jekyll, Just the Docs, tema och publicering för docs-sajten
+globs: "{_config.yml,_sass/**,_includes/**,assets/**,Gemfile,.github/**}"
+alwaysApply: false
+---
+
+# Sajten
+
+- Jekyll 4.4 + Just the Docs 0.12. Tema: `just-the-docs`, färgschema `kalkyldata`.
+- `baseurl` är `/docs-kalkyldata`. Alla interna URL:er går via `relative_url`.
+- Designtokens: `_sass/custom/setup.scss` (`$kl-*`). Färgschema: `_sass/color_schemes/kalkyldata.scss`.
+- Sidlayout och startsida: `_sass/custom/custom.scss`, `_sass/custom/landing.scss`.
+- `_includes/head_custom.html` styr bland annat att Användarguide är öppen i sidomenyn.
+- CI (`.github/workflows/ci.yml`): `bundle exec jekyll build` sedan `python3 .github/scripts/check-doc-links.py`.
+- Publicering till GitHub Pages sker från `main` via `.github/workflows/pages.yml`.
+- `_config.yml` `exclude` ska fortsätta utelämna `AGENTS.md`, `CONTRIBUTING.md` och `.cursor/`.
+- Ändra inte `google_site_verification`, `url` eller `baseurl` utan uppdrag.

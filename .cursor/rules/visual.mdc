@@ -1,0 +1,15 @@
+---
+description: Färger, typsnitt och textstorlekar ska följa kalkyldata.se
+globs: "{_sass/**,_includes/head_custom.html,assets/css/**}"
+alwaysApply: false
+---
+
+# Utseende
+
+Sajten är hjälp, nyheter, guider och manual. Visuellt ska den följa kalkyldata.se.
+
+- Ändra färg och storlek i `_sass/custom/setup.scss`. Läs `.cursor/knowledge/design.md` innan du hittar på nya värden.
+- Typsnitt: Geist. Kod: JetBrains Mono.
+- Brödtext 16 px, navigation och hjälptext 14 px, h1 28 px / vikt 600.
+- Primär knapp är nästan svart med vit text. Inga petrolblå eller gula tema färger.
+- Håll rubriker i normal versal. Just the Docs versaler på h4 ska inte komma tillbaka.

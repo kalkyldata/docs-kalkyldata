@@ -23,6 +23,21 @@ defaults:
     values:
       layout: "default"
 
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - AGENTS.md
+  - CONTRIBUTING.md
+  - .cursor/
+
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag

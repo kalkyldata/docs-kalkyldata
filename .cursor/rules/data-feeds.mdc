@@ -1,0 +1,28 @@
+---
+description: JSON-format för changelog, nyheter och prislisteloggar i _data
+globs: _data/**/*.json
+alwaysApply: false
+---
+
+# Datafiler för nyheter och loggar
+
+`docs/news/changelog.md`, `docs/news/whats-new.md` och `docs/administration/price-lists.md` renderar `_data`. Ändra JSON, inte de loopande Markdown-sidorna, när en ny post ska läggas till.
+
+## Format
+
+```json
+{
+  "date": "2026-12-18",
+  "title": "Kort rubrik",
+  "description": "Brödtext. Changelog kan innehålla Markdown."
+}
+```
+
+- `date`: `YYYY-MM-DD`
+- Filnamn changelog: `YYYY-MM-DD-HH-MM.json` (samma mönster som befintliga filer)
+- Filnamn nyheter: `YYYY-MM-DD-HH-MM.json`
+- Filnamn prislistor: `prislista-YYYY-MM-DD-HH-MM.json`
+- En fil per post. Skriv inte över äldre poster.
+- Changelog-beskrivningar använder ofta `###` och punktlistor. Nyheter och prislistor är oftast en kort mening.
+
+Lägg filen i rätt mapp: `_data/changelog/`, `_data/news/` eller `_data/pricelists/`.

@@ -1,0 +1,15 @@
+---
+description: Grundregler för dokumentationsrepot docs-kalkyldata
+alwaysApply: true
+---
+
+# docs-kalkyldata
+
+- Sajten är Kalkyldatas **hjälp, nyheter, guider och manual**. Appkällkod, artikelbibliotek och ersättningsregler ligger i andra repon.
+- Utseendet ska följa **kalkyldata.se**: Geist, varm grå, svart text, 14 px i navigation och 16 px i brödtext. Tokens: `_sass/custom/setup.scss` och `.cursor/knowledge/design.md`.
+- Användardokumentation skrivs på **svenska**. Följ `docs/reference/terminology.md`.
+- Hitta inte på produktbeteende. Källa: befintliga sidor under `docs/`, därefter `.cursor/knowledge/product.md`.
+- Interna länkar: `[Text]({{ "/sokvag/" | relative_url }})`. Använd inte `](/sokvag/)`.
+- Efter innehållsändringar: `bundle exec jekyll build` och `python .github/scripts/check-doc-links.py`.
+- Ändra inte juridik, partnertext eller historiska nyhets-/changelogfiler utan uttryckligt uppdrag.
+- Agentstöd ligger i `AGENTS.md` och `.cursor/`. Lägg inte de filerna under `docs/`.

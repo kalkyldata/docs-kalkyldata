@@ -131,6 +131,8 @@ För mindre ändringar, som stavfel eller uppenbara rättelser, går det bra att
 
 Dokumentationen följer Kalkyldatas etablerade terminologi och skrivs med användaren i fokus. Vid större ändringar kan innehållet därför behöva justeras för att passa dokumentationens struktur och begrepp.
 
+Instruktioner för agenter och bidragsgivare finns i [AGENTS.md](AGENTS.md) och [CONTRIBUTING.md](CONTRIBUTING.md).
+
 
 ---
 

@@ -1,32 +1,40 @@
 //
-// Kalkyldata shared design tokens
+// Tokens from kalkyldata.se (computed theme, Dec 2026).
+// This file is imported before the color scheme.
 //
 
 // Brand
-$kl-primary: #0b5c80;
-$kl-primary-dark: #084a68;
-$kl-accent: #ffc629;
-$kl-accent-ink: #1b1400;
-$kl-deep: #12303f;
+$kl-primary: hsl(0, 0%, 2%);
+$kl-on-primary: #ffffff;
+$kl-text: hsl(0, 0%, 2%);
+$kl-text-muted: hsl(0, 0%, 39%);
 
-// Text
-$kl-text: #0f1a24;
-$kl-text-muted: #4a5b69;
-
-// Surfaces
-$kl-background: #f3f6f8;
-$kl-background-subtle: #e9eff3;
+// Surfaces. Body is slightly lighter than the sidebar.
+$kl-background: hsl(40, 13%, 97%);
+$kl-sidebar: hsl(40, 9%, 93%);
+$kl-hover: hsl(45, 7%, 89%);
+$kl-active: hsl(45, 7%, 86%);
 $kl-surface: #ffffff;
+$kl-border: hsl(40, 6%, 89%);
 
-// Borders
-$kl-border: #d5dee5;
+// Status, matched to the app
+$kl-time: #2f6f6b;
+$kl-money: #7a5c2e;
+$kl-info: #1e40af;
+$kl-success: #15803d;
+$kl-warning: #92400e;
+$kl-danger: hsl(354, 85%, 45%);
 
-// Status
-$kl-success: #16a34a;
-$kl-warning: #d97706;
-$kl-danger: #dc2626;
+// Type and shape
+$kl-font: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+$kl-font-mono: "JetBrains Mono", ui-monospace, menlo, consolas, monospace;
+$kl-radius: 0.75rem;
+$kl-text-ui: 0.875rem;
+$kl-text-body: 1rem;
+$kl-text-h1: 1.75rem;
+$kl-text-h2: 1.25rem;
+$kl-text-h3: 1.0625rem;
 
-// Typography
-$kl-font: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
 $body-font-family: $kl-font;
 $body-heading-font-family: $kl-font;
+$mono-font-family: $kl-font-mono;

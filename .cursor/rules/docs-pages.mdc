@@ -1,0 +1,45 @@
+---
+description: Frontmatter, länkar och skrivsätt för Markdown-sidor i docs/
+globs: docs/**/*.md
+alwaysApply: false
+---
+
+# Dokumentationssidor
+
+## Frontmatter
+
+Varje sida har minst:
+
+```yaml
+---
+layout: default
+title: "Sidtitel"
+parent: "Förälderns title"
+nav_order: 1
+permalink: /sokvag/
+description: "En mening för sökning och SEO."
+category: "guide"
+tags: ["ämne"]
+audience: "user"
+---
+```
+
+- `parent` måste matcha föräldrasidans `title` exakt, inklusive citattecken i YAML.
+- Sidor under en användarguide-sektion ska ha `grand_parent: "Användarguide"`.
+- Avsnittssidor har `has_children: true`.
+- `permalink` är unik, gemener, bindestreck, utan å/ä/ö, med avslutande `/`.
+- `audience`: `user`, `advanced` eller `admin`. `category`: `guide`, `reference`, `help`, `news`, `legal`, `partner`.
+
+## Innehåll
+
+- En H1 som matchar sidans syfte. UI-namn i **fetstil**.
+- Guider: steg-för-steg. Referens: tabeller och uppslag.
+- Callouts: `{: .note }` eller `{: .warning }` direkt före citatblocket.
+- Bilder: `figure` med klass som redan finns i `_sass/custom/custom.scss`, `src` via `relative_url`.
+- Relaterade sidor längst ned med `relative_url`-länkar.
+
+## Terminologi
+
+Använd **kalkylartikel**, **uppgift**, **del**, **kalkyl**, **AI-agenten**. Undvik artikel, item, task, part, berika/enrichment i användartext.
+
+Tekniska prefix (`itm_`, `tsk_`, `SV-ATL`, `SV-ENR`, `kdx/1`) hör hemma på avancerade sidor.
