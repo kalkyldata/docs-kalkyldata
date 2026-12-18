@@ -13,3 +13,4 @@ alwaysApply: true
 - Efter innehållsändringar: `bundle exec jekyll build` och `python .github/scripts/check-doc-links.py`.
 - Ändra inte juridik, partnertext eller historiska nyhets-/changelogfiler utan uttryckligt uppdrag.
 - Agentstöd ligger i `AGENTS.md` och `.cursor/`. Lägg inte de filerna under `docs/`.
+- Pusha inte. Användaren publicerar från GitHub Desktop. Sajten byggs om på `main` och är klar först efter några minuter.

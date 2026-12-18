@@ -22,13 +22,6 @@ Flera sidor under Användarguide saknar `grand_parent: "Användarguide"`, bland 
 
 ## Länkar
 
-`docs/partner/index.md` använder rotabsoluta länkar:
-
-- `/avancerat/kdx-format/`
-- `/hjalp/kontakt/`
-
-`check-doc-links.py` flaggar `](/...)`. CI kan därför faila tills de byts till `relative_url`.
-
 README pekar både på `kalkyldata.github.io/docs-kalkyldata/` och `docs.kalkyldata.se`. `_config.yml` använder GitHub Pages-URL:en.
 
 ## Innehåll och metadata

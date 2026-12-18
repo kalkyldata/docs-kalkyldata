@@ -115,7 +115,7 @@ Filtret lägger till webbplatsens `baseurl`.
 
 Dokumentationen publiceras automatiskt via **GitHub Actions** till GitHub Pages.
 
-När ändringar pushas till den publicerade branchen byggs dokumentationen och den nya versionen publiceras automatiskt.
+När ändringar pushas till `main`, normalt från GitHub Desktop, byggs dokumentationen om via GitHub Actions. Den nya versionen syns efter några minuter.
 
 ## Bidrag och ändringar
 

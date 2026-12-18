@@ -12,19 +12,9 @@ audience: "user"
 
 <section class="kd-hero">
   <h1>Hjälp och guider för Kalkyldata</h1>
-  <p class="kd-lead">Hitta svar om kalkyler, materialpriser, offerter och AI-agenten. Sök, bläddra i menyn eller välj ett ämne nedan.</p>
-  <button type="button" class="kd-searchbtn" id="kd-search">
-    <span aria-hidden="true">🔍</span> Sök i dokumentationen
-  </button>
+  <p class="kd-lead">Hitta svar om kalkyler, materialpriser, offerter och AI-agenten. Bläddra i menyn eller välj ett ämne nedan.</p>
   <p class="kd-note">Du kan också fråga AI-agenten direkt i appen.</p>
 </section>
-
-<script>
-document.getElementById('kd-search').addEventListener('click', function () {
-  var i = document.getElementById('search-input');
-  if (i) { window.scrollTo(0, 0); i.focus(); }
-});
-</script>
 
 ## Vanliga ämnen
 

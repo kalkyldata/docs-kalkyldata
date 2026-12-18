@@ -18,6 +18,10 @@ python .github/scripts/check-doc-links.py
 
 Förhandsvisning: `bundle exec jekyll serve` och öppna `http://localhost:4000/docs-kalkyldata/`.
 
+## Publicering
+
+Push till `main` görs från GitHub Desktop. GitHub Actions bygger om sajten och publicerar den. Räkna med några minuter innan den nya versionen syns.
+
 ## Pull request
 
 Beskriv vad som ändrats och varför. För stavfel och uppenbara rättelser behövs ingen issue först.

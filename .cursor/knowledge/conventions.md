@@ -123,4 +123,6 @@ Skriptet kräver `_site/`. Det stoppar duplicerade permalänkar, rotabsoluta lä
 
 ## Publicering
 
-Push eller merge till `main` bygger och publicerar GitHub Pages. CI körs på `main` och på pull requests.
+Användaren pushar från **GitHub Desktop**. Agenten committar bara på begäran och pushar inte.
+
+En push till `main` startar `.github/workflows/pages.yml`. Sajten byggs om och publiceras till GitHub Pages. Det tar några minuter. Den gamla versionen ligger kvar tills bygget är klart.

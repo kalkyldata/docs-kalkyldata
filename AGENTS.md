@@ -21,7 +21,11 @@ App: [kalkyldata.se](https://kalkyldata.se/)
 - Interna länkar: `[Text]({{ "/sokvag/" | relative_url }})`. Rotabsoluta länkar som `](/sokvag/)` failar CI.
 - Nya eller flyttade sidor: uppdatera föräldrasidans lista och `site-map.md`.
 - Ändra inte juridiska texter, partnererbjudanden eller publicerade nyheter utan uttryckligt uppdrag.
-- Committa bara när användaren ber om det.
+- Committa bara när användaren ber om det. Pusha inte. Användaren publicerar själv från **GitHub Desktop**.
+
+## Publicering
+
+Push till `main` från GitHub Desktop startar ombyggnaden. GitHub Actions bygger Jekyll-sajten och publicerar den till GitHub Pages. Det tar några minuter. Den publicerade sajten är oförändrad tills bygget är klart. Ladda om [docs-sajten](https://kalkyldata.github.io/docs-kalkyldata/) efter det, inte direkt efter push.
 
 ## Verifiera
 

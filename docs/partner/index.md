@@ -87,7 +87,7 @@ Ett recept kopplar ihop:
 2. Tillhörande montagemoment (arbetskoder enligt ATL med tidsåtgång).
 3. Hjälpmaterial och montagemetod.
 
-Recepten levereras i det öppna och versionerade formatet **`kdx/1`** (se [Utbytesformatet kdx/1](/avancerat/kdx-format/)), vilket gör dem enkla att importera till andra system eller använda som grund för automatiska offertmallar.
+Recepten levereras i det öppna och versionerade formatet **`kdx/1`** (se [Utbytesformatet kdx/1]({{ "/avancerat/kdx-format/" | relative_url }})), vilket gör dem enkla att importera till andra system eller använda som grund för automatiska offertmallar.
 
 ## 5. Beräknings- och optimeringsmotor (Headless Engine)
 
@@ -157,7 +157,7 @@ Eftersom datatjänsterna är ett fokuserat B2B-erbjudande tillämpar vi en renod
 
 API-nycklar, MCP-slutpunkter och partneravtal sätts upp manuellt efter genomgång av era tekniska behov. 
 
-Kontakta oss via [Kontakta support](/hjalp/kontakt/) med följande information:
+Kontakta oss via [Kontakta support]({{ "/hjalp/kontakt/" | relative_url }}) med följande information:
 
 1. **Företagsnamn och verksamhetstyp** (affärssystem, AI/contech-bolag, grossist, e-handel, installationsföretag).
 2. **Vilka moduler och gränssnitt ni är intresserade av** (REST API, MCP Server, grossistkatalog, bild-CDN, ATL, kalkylrecept).
