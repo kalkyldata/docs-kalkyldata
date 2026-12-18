@@ -41,4 +41,4 @@ Nyhets- och prislistposter får sajtadressen till sin sida:
 2. Alla valda filer skrivs till staging.
 3. `docs_pg` töms och fylls från staging i samma transaktion.
 
-Den gamla kunskapsbasen ligger kvar tills den nya är färdig.
+Den gamla kunskapsbasen ligger kvar tills den nya är färdig. Varje sparning till staging sätter först en tidsgräns på 60 sekunder. En insert som inte blir klar avbryts och försöks en gång till. Lyckas det inte byts tabellen inte.
