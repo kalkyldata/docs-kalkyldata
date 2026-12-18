@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Villkor och integritet"
-nav_order: 8
+nav_order: 9
 permalink: /villkor/
 description: "Information om Kalkyldatas användarvillkor, personuppgifter, AI och databehandling samt cookies och lokal lagring."
 category: "legal"

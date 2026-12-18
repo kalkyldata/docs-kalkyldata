@@ -4,21 +4,7 @@
 
 ## Navigation
 
-Flera syskon delar samma `nav_order`. Just the Docs faller då tillbaka på titelordning.
-
-| Grupp | Krock |
-| --- | --- |
-| Topp | Referens och Administration har båda `nav_order: 4` |
-| Topp | För avancerade användare och Nyheter har båda `nav_order: 6` |
-| Kalkyl | Materialpriser, Kommentarer och Prisoptimering har alla `7` |
-| Referens | Terminologi och Söksyntax har båda `2` |
-| Referens | Vad AI-agenten kan göra och Rapportkonfiguration har båda `4` |
-| Administration | Hantera prisprofiler och Prislistor har båda `2` |
-| Avancerat | API och Ersättningsregler har båda `7` |
-
-`docs/reference/columns.md` ligger i `docs/reference/` men har `parent: "Kalkyl"` och permalink `/anvandarguide/referens/kolumnreferens/`.
-
-Flera sidor under Användarguide saknar `grand_parent: "Användarguide"`, bland annat de flesta kalkylsidor. Chat-, rapport- och kalkylartikelsidor har det oftast.
+`docs/reference/columns.md` ligger i `docs/reference/` men hör till Kalkyl i menyn. Permalinken är `/anvandarguide/referens/kolumnreferens/`.
 
 ## Länkar
 

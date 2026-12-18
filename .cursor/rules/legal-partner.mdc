@@ -9,4 +9,4 @@ alwaysApply: false
 - `docs/legal/*.md` är publicerade sammanfattningar. Ändra formuleringar bara när uppdraget gäller villkor, integritet, cookies eller AI-databehandling.
 - `docs/legal/*.txt` är källtexter. Synka inte automatiskt mot Markdown utan att användaren ber om det.
 - `docs/partner/index.md` beskriver B2B-erbjudanden, API och MCP. Hitta inte på endpoints, SLA, priser eller verktyg som inte redan står där.
-- Partner-sidan har i dag rotabsoluta länkar. Vid redigering: byt till `relative_url` så CI-länkkollen går igenom.
+- Interna länkar på partner-sidan ska använda `relative_url`.

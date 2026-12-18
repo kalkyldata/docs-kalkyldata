@@ -2,7 +2,7 @@
 layout: default
 title: "Terminologi"
 parent: "Referens"
-nav_order: 2
+nav_order: 1
 permalink: /referens/terminologi/
 description: "Ordlista över de begrepp som används i Kalkyldatas gränssnitt och dokumentation."
 category: "reference"

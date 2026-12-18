@@ -1,6 +1,6 @@
 ---
 description: Färger, typsnitt och textstorlekar ska följa kalkyldata.se
-globs: "{_sass/**,_includes/head_custom.html,assets/css/**}"
+globs: "{_sass/**,_includes/**,assets/css/**,assets/images/kalkyldata-mark.svg}"
 alwaysApply: false
 ---
 

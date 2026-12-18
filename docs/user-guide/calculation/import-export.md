@@ -2,7 +2,8 @@
 layout: default
 title: "Import och export av kalkyldata"
 parent: "Kalkyl"
-nav_order: 8
+grand_parent: "Användarguide"
+nav_order: 5
 permalink: /anvandarguide/kalkyl/import-export/
 description: "Exportera och importera kalkyldata för att återanvända eller flytta uppgifter, kalkylartiklar, delar och hela kalkyler."
 category: "guide"

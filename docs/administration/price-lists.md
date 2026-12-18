@@ -2,7 +2,7 @@
 layout: default
 title: Prislistor
 parent: Administration
-nav_order: 2
+nav_order: 3
 permalink: /administration/prislistor/
 description: Löpande logg över uppdateringar av prislistor.
 category: guide

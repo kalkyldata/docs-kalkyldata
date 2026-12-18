@@ -2,7 +2,8 @@
 layout: default
 title: "Sök och filtrera i kalkylen"
 parent: "Kalkyl"
-nav_order: 9
+grand_parent: "Användarguide"
+nav_order: 4
 permalink: /anvandarguide/kalkyl/sok-och-filtrera/
 description: "Sök, filtrera, sortera och anpassa visningen i kalkyltabellen."
 category: "guide"

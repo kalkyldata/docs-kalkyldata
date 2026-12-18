@@ -1,5 +1,5 @@
-title: Kalkyldata Docs
-description: Dokumentation för Kalkyldata
+title: Kalkyldata
+description: Hjälp, nyheter, guider och manual för Kalkyldata
 theme: just-the-docs
 lang: sv
 locale: sv_SE
@@ -9,6 +9,11 @@ baseurl: "/docs-kalkyldata"
 
 nav_sort: case_insensitive
 nav_external_links_new_tab: true
+
+aux_links:
+  "Öppna Kalkyldata":
+    - "https://kalkyldata.se/"
+aux_links_new_tab: true
 
 color_scheme: kalkyldata
  

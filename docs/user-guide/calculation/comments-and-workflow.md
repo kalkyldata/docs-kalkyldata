@@ -2,6 +2,7 @@
 layout: default
 title: "Kommentarer"
 parent: "Kalkyl"
+grand_parent: "Användarguide"
 nav_order: 7
 permalink: /anvandarguide/kalkyl/kommentarer/
 description: "Lägg till och hantera interna kommentarer på delar och kalkylartiklar medan du arbetar med kalkylen."

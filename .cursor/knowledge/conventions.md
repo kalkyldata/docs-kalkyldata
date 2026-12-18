@@ -35,7 +35,7 @@ audience: "user"
 
 - Toppsektioner har ingen `parent`. De har `has_children: true`.
 - `parent` = förälderns `title`, inte mappnamnet. Exempel: `"Chat och AI-agenten"`, `"Hjälp och felsökning"`, `"För avancerade användare"`, `"Villkor och integritet"`.
-- `grand_parent` krävs av Just the Docs för tredje nivån. Flera kalkylsidor saknar det i dag; nya sidor ska ha det.
+- `grand_parent` krävs av Just the Docs för tredje nivån. Sidor under Kalkyl, Chat, Rapporter och Kalkylartiklar har `grand_parent: "Användarguide"`.
 - `nav_order` ska vara unikt bland syskon. Decimaler används, till exempel `2.5`.
 - Citera strängar i YAML. Äldre sidor (nyheter, vissa referenser) saknar citattecken; nya sidor ska citera.
 

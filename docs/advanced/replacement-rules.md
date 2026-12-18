@@ -2,7 +2,7 @@
 layout: default
 title: "Ersättningsregler"
 parent: "För avancerade användare"
-nav_order: 7
+nav_order: 8
 permalink: /avancerat/ersattningsregler/
 description: "Skapa egna ersättningsregler som styr vilka artiklar prisoptimeringen får byta ut och vilka alternativ som är tillåtna."
 category: "reference"

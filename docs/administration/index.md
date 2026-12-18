@@ -1,7 +1,7 @@
 ---
 title: "Administration"
 layout: default
-nav_order: 4
+nav_order: 5
 has_children: true
 permalink: /administration/
 description: "Hantera dina kontouppgifter, prisprofiler och rabattbrev som används i Kalkyldata."

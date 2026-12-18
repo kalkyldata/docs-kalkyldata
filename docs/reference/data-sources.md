@@ -34,13 +34,13 @@ Varje materialartikel identifieras med sitt **E-nummer**. När en uppgift använ
 | **Nettopris** | Priset efter den rabatt som gäller enligt ditt rabattbrev. |
 | **Rabattbrev** | Underlag med dina avtalade rabatter hos en grossist. |
 
-När Kalkyldata hittar samma artikel hos flera grossister beräknas nettopriset utifrån dina rabattbrev och de tillgängliga prisuppgifterna. Kalkyldata kan därefter välja den grossist som ger det lägsta nettopriset.
+När Kalkyldata hittar samma artikel hos flera grossister beräknas nettopriset utifrån dina rabattbrev. Kalkyldata väljer den grossist som ger det lägsta nettopriset. Den fullständiga genomgången finns i guiden.
 
 Läs mer om [hur materialpriserna sätts]({{ "/anvandarguide/kalkyl/materialpriser/" | relative_url }}) och [hur du hanterar rabattbrev]({{ "/administration/rabattbrev/" | relative_url }}).
 
 ### Om ett pris saknas
 
-Om ett artikelnummer inte kan hittas i prisunderlaget kan Kalkyldata inte göra ett normalt `SV-ENR`-uppslag för artikeln.  Prisuppslaget faller tillbaka till det uppskattade pris som är angivet i uppgiften.
+Om ett artikelnummer inte kan hittas i prisunderlaget behålls det pris som redan finns angivet på kalkylartikeln.
 
 Du kan använda **Övrigt material** om materialet ska anges manuellt.
 

@@ -13,11 +13,11 @@ Filnamn är engelska. Permalänkar är svenska.
 | `docs/get-started/index.md` | Kom igång | 2 | `/kom-igang/` |
 | `docs/user-guide/index.md` | Användarguide | 3 | `/anvandarguide/` |
 | `docs/reference/index.md` | Referens | 4 | `/referens/` |
-| `docs/administration/index.md` | Administration | 4 | `/administration/` |
-| `docs/advanced/index.md` | För avancerade användare | 6 | `/avancerat/` |
+| `docs/administration/index.md` | Administration | 5 | `/administration/` |
 | `docs/news/index.md` | Nyheter | 6 | `/nyheter/` |
-| `docs/help/index.md` | Hjälp och felsökning | 7 | `/hjalp/` |
-| `docs/legal/index.md` | Villkor och integritet | 8 | `/villkor/` |
+| `docs/advanced/index.md` | För avancerade användare | 7 | `/avancerat/` |
+| `docs/help/index.md` | Hjälp och felsökning | 8 | `/hjalp/` |
+| `docs/legal/index.md` | Villkor och integritet | 9 | `/villkor/` |
 | `docs/partner/index.md` | Partner och B2B | 10 | `/partner/` |
 
 ## Översikt — parent `Översikt`
@@ -53,22 +53,22 @@ Avsnitt: `docs/user-guide/chat/index.md` → `/anvandarguide/chat/` (nav 1 under
 | `docs/user-guide/chat/project-info.md` | Projektinfo | 5 | `/anvandarguide/chat/projektinfo/` |
 | `docs/user-guide/chat/project-documents.md` | Projekthandlingar | 6 | `/anvandarguide/chat/projekthandlingar/` |
 
-### Kalkyl — parent `Kalkyl`
+### Kalkyl — parent `Kalkyl`, grand_parent `Användarguide`
 
 Avsnitt: `docs/user-guide/calculation/index.md` → `/anvandarguide/kalkyl/` (nav 2)
 
-| Fil | Titel | nav | Permalink | grand_parent |
-| --- | --- | --- | --- | --- |
-| `docs/user-guide/calculation/manage-parts.md` | Skapa och hantera delar | 2 | `/anvandarguide/kalkyl/delar/` | saknas |
-| `docs/user-guide/calculation/add-items.md` | Lägg till kalkylartiklar | 3 | `/anvandarguide/kalkyl/lagg-till-kalkylartiklar/` | saknas |
-| `docs/user-guide/calculation/material-prices.md` | Materialpriser | 7 | `/anvandarguide/kalkyl/materialpriser/` | saknas |
-| `docs/user-guide/calculation/comments-and-workflow.md` | Kommentarer | 7 | `/anvandarguide/kalkyl/kommentarer/` | saknas |
-| `docs/user-guide/calculation/price-optimization.md` | Prisoptimering | 7 | `/anvandarguide/kalkyl/prisoptimering/` | Användarguide |
-| `docs/user-guide/calculation/import-export.md` | Import och export av kalkyldata | 8 | `/anvandarguide/kalkyl/import-export/` | saknas |
-| `docs/user-guide/calculation/search-and-filter.md` | Sök och filtrera i kalkylen | 9 | `/anvandarguide/kalkyl/sok-och-filtrera/` | saknas |
-| `docs/reference/columns.md` | Kolumnreferens | 8 | `/anvandarguide/referens/kolumnreferens/` | saknas |
+| Fil | Titel | nav | Permalink |
+| --- | --- | --- | --- |
+| `docs/user-guide/calculation/manage-parts.md` | Skapa och hantera delar | 1 | `/anvandarguide/kalkyl/delar/` |
+| `docs/user-guide/calculation/add-items.md` | Lägg till kalkylartiklar | 2 | `/anvandarguide/kalkyl/lagg-till-kalkylartiklar/` |
+| `docs/user-guide/calculation/material-prices.md` | Materialpriser | 3 | `/anvandarguide/kalkyl/materialpriser/` |
+| `docs/user-guide/calculation/search-and-filter.md` | Sök och filtrera i kalkylen | 4 | `/anvandarguide/kalkyl/sok-och-filtrera/` |
+| `docs/user-guide/calculation/import-export.md` | Import och export av kalkyldata | 5 | `/anvandarguide/kalkyl/import-export/` |
+| `docs/user-guide/calculation/price-optimization.md` | Prisoptimering | 6 | `/anvandarguide/kalkyl/prisoptimering/` |
+| `docs/user-guide/calculation/comments-and-workflow.md` | Kommentarer | 7 | `/anvandarguide/kalkyl/kommentarer/` |
+| `docs/reference/columns.md` | Kolumnreferens | 8 | `/anvandarguide/referens/kolumnreferens/` |
 
-Kolumnreferens ligger fysiskt under `docs/reference/` men har `parent: "Kalkyl"`.
+Kolumnreferens ligger fysiskt under `docs/reference/` men har `parent: "Kalkyl"` och `grand_parent: "Användarguide"`.
 
 ### Rapporter — parent `Rapporter`, grand_parent `Användarguide`
 
@@ -96,11 +96,11 @@ Avsnitt: `docs/user-guide/items/index.md` → `/anvandarguide/kalkylartiklar/` (
 
 | Fil | Titel | nav | Permalink |
 | --- | --- | --- | --- |
-| `docs/reference/terminology.md` | Terminologi | 2 | `/referens/terminologi/` |
+| `docs/reference/terminology.md` | Terminologi | 1 | `/referens/terminologi/` |
 | `docs/reference/search-syntax.md` | Söksyntax | 2 | `/referens/soksyntax/` |
 | `docs/reference/calculation-rules.md` | Beräkningsregler | 3 | `/referens/berakningsregler/` |
 | `docs/reference/ai-actions.md` | Vad AI-agenten kan göra | 4 | `/referens/ai-atgarder/` |
-| `docs/reference/report-config.md` | Rapportkonfiguration | 4 | `/referens/rapportkonfiguration/` |
+| `docs/reference/report-config.md` | Rapportkonfiguration | 5 | `/referens/rapportkonfiguration/` |
 | `docs/reference/data-sources.md` | Prislistor och tidlistor | 6 | `/referens/prislistor-och-tidlistor/` |
 
 ## Administration — parent `Administration`
@@ -109,8 +109,8 @@ Avsnitt: `docs/user-guide/items/index.md` → `/anvandarguide/kalkylartiklar/` (
 | --- | --- | --- | --- |
 | `docs/administration/account.md` | Konto och inställningar | 1 | `/administration/konto/` |
 | `docs/administration/pricing-profiles.md` | Hantera prisprofiler | 2 | `/administration/prisprofiler/` |
-| `docs/administration/price-lists.md` | Prislistor | 2 | `/administration/prislistor/` |
-| `docs/administration/discount-letters.md` | Hantera rabattbrev | 3 | `/administration/rabattbrev/` |
+| `docs/administration/price-lists.md` | Prislistor | 3 | `/administration/prislistor/` |
+| `docs/administration/discount-letters.md` | Hantera rabattbrev | 4 | `/administration/rabattbrev/` |
 
 Prislistor renderar `_data/pricelists/`.
 
@@ -125,8 +125,8 @@ Prislistor renderar `_data/pricelists/`.
 | `docs/advanced/github-contribute.md` | Bidra till artikelbiblioteket via GitHub | 5 | `/avancerat/github-bidrag/` |
 | `docs/advanced/validate-json.md` | Validera och felsök din JSON | 6 | `/avancerat/validera-json/` |
 | `docs/advanced/api-integration.md` | API och integrationer | 7 | `/avancerat/api/` |
-| `docs/advanced/replacement-rules.md` | Ersättningsregler | 7 | `/avancerat/ersattningsregler/` |
-| `docs/advanced/github-contribute-rules.md` | Bidra med ersättningsregler via GitHub | 8 | `/avancerat/github-bidrag-ersattningsregler/` |
+| `docs/advanced/replacement-rules.md` | Ersättningsregler | 8 | `/avancerat/ersattningsregler/` |
+| `docs/advanced/github-contribute-rules.md` | Bidra med ersättningsregler via GitHub | 9 | `/avancerat/github-bidrag-ersattningsregler/` |
 
 ## Nyheter — parent `Nyheter`
 
@@ -158,6 +158,7 @@ Parallella källtexter: `docs/legal/*.txt`.
 
 | Fil | Används på |
 | --- | --- |
+| `assets/images/kalkyldata-mark.svg` | Sidhuvud och favicon, samma märke som kalkyldata.se |
 | `assets/images/kalkyl-overview.png` | Startsida, standard-OG |
 | `assets/images/kalkyl-vyer.png` | Vad är Kalkyldata? |
 | `assets/images/kalkyl-snabbsok.png` | Snabbsök |

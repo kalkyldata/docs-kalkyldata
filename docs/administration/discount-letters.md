@@ -2,7 +2,7 @@
 layout: default
 title: "Hantera rabattbrev"
 parent: "Administration"
-nav_order: 3
+nav_order: 4
 permalink: /administration/rabattbrev/
 description: "Se vilka rabattbrev som är inlästa, ersätt ett rabattbrev när avtalet ändras och uppdatera priser i befintliga kalkyler."
 category: "guide"

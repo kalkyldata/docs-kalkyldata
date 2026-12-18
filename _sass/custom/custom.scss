@@ -13,6 +13,28 @@
   font-weight: 600;
 }
 
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.site-logo-mark {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0.35rem;
+  flex-shrink: 0;
+}
+
+.kd-footer {
+  font-size: $kl-text-ui;
+  color: $kl-text-muted;
+}
+
+.kd-footer a {
+  color: $kl-text;
+}
+
 .main-content h1,
 .main-content h2,
 .main-content h3,

@@ -2,7 +2,8 @@
 layout: default
 title: "Lägg till kalkylartiklar"
 parent: "Kalkyl"
-nav_order: 3
+grand_parent: "Användarguide"
+nav_order: 2
 permalink: /anvandarguide/kalkyl/lagg-till-kalkylartiklar/
 description: "Lägg till kalkylartiklar med snabbsök, från AI-agentens förslag eller direkt i kalkylpanelen."
 category: "guide"

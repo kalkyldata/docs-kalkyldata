@@ -24,6 +24,8 @@ Vill du veta hur du utför en uppgift, till exempel skapar en del eller bygger e
 * [Söksyntax]({{ "/referens/soksyntax/" | relative_url }}) — syntax för sökningar, till exempel citattecken, uteslutning med minustecken och fältfilter som `nr:` och `kat:`.
 * [Beräkningsregler]({{ "/referens/berakningsregler/" | relative_url }}) — hur arbetstid, materialkostnad, summor, påslag och moms räknas fram.
 * [Vad AI-agenten kan göra]({{ "/referens/ai-atgarder/" | relative_url }}) — vilka åtgärder AI-agenten kan utföra och vilka begränsningar som gäller.
+* [Rapportkonfiguration]({{ "/referens/rapportkonfiguration/" | relative_url }}) — uppslag över rapportmallar och inställningar. Den utförliga texten finns i guiderna för rapporter.
+* [Prislistor och tidlistor]({{ "/referens/prislistor-och-tidlistor/" | relative_url }}) — vilka underlag som används för materialpris och arbetstid. Hur priset sätts står i guiden om materialpriser.
 
 ## När du ska använda referensen
 

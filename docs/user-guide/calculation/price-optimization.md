@@ -3,7 +3,7 @@ layout: default
 title: "Prisoptimering"
 parent: "Kalkyl"
 grand_parent: "Användarguide"
-nav_order: 7
+nav_order: 6
 permalink: /anvandarguide/kalkyl/prisoptimering/
 description: "Byt ut material mot billigare tillåtna alternativ med ersättningsregler och godkänn förslagen innan något ändras."
 category: "guide"

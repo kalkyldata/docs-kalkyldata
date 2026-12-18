@@ -37,6 +37,8 @@ Manualen är lite luftigare än appens täta paneler, men samma skala.
 
 Ändra storlek i `setup.scss` (`$kl-text-*`). Färgschemat mappar dem till Just the Docs `$font-size-5`–`$font-size-8`.
 
-## Inte gjort ännu
+## Ram
 
-Logotyp, sidfot, svensk sökplaceholder och länk till appen i sidhuvudet. Det är ram, inte färg eller typografi.
+Sidhuvudet visar märket från kalkyldata.se och namnet **Kalkyldata**. Märket ligger i `assets/images/kalkyldata-mark.svg` och ritas av `_includes/title.html`.
+
+Sökfältet säger **Sök i dokumentationen**. Sidfoten pekar på appen, support och villkor. Länken **Öppna Kalkyldata** ligger i sidhuvudet.

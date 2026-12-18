@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "För avancerade användare"
-nav_order: 6
+nav_order: 7
 permalink: /avancerat/
 description: "Arbeta med Kalkyldatas JSON-format, kdx/1, ersättningsregler och andra avancerade funktioner."
 category: "reference"

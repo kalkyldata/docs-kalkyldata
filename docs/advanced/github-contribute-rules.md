@@ -2,7 +2,7 @@
 layout: default
 title: "Bidra med ersättningsregler via GitHub"
 parent: "För avancerade användare"
-nav_order: 8
+nav_order: 9
 permalink: /avancerat/github-bidrag-ersattningsregler/
 description: "Så bidrar du med gemensamma ersättningsregler via GitHub och gör dem tillgängliga som systemregler för alla användare."
 category: "reference"

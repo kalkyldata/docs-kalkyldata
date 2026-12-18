@@ -2,6 +2,7 @@
 layout: default
 title: "Kolumnreferens"
 parent: "Kalkyl"
+grand_parent: "Användarguide"
 nav_order: 8
 permalink: /anvandarguide/referens/kolumnreferens/
 description: "Förklaring av alla kolumner i kalkyltabellen och kalkylartikelkorten, inklusive innehåll, redigerbarhet och standardvisning."

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Hjälp och felsökning"
-nav_order: 7
+nav_order: 8
 permalink: /hjalp/
 description: "Vanliga frågor, felmeddelanden och hjälp med att lösa problem i Kalkyldata."
 category: "help"

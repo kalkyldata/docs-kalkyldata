@@ -2,7 +2,8 @@
 layout: default
 title: "Materialpriser"
 parent: "Kalkyl"
-nav_order: 7
+grand_parent: "Användarguide"
+nav_order: 3
 permalink: /anvandarguide/kalkyl/materialpriser/
 description: "Så sätts materialpriserna i Kalkyldata: listpriser från grossister jämförs med dina rabattbrev och det lägsta nettopriset väljs."
 category: "guide"

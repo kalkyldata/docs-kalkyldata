@@ -2,7 +2,8 @@
 layout: default
 title: "Skapa och hantera delar"
 parent: "Kalkyl"
-nav_order: 2
+grand_parent: "Användarguide"
+nav_order: 1
 permalink: /anvandarguide/kalkyl/delar/
 description: "Skapa och organisera delar för att strukturera kalkylen efter områden, etapper eller byggnadsdelar."
 category: "guide"

@@ -7,7 +7,7 @@ Det läser källfiler på `main` i `kalkyldata/docs-kalkyldata`, inte den färdi
 ## När det körs
 
 - Varje natt **03:20**, som säkerhetsnät
-- Vid push till `main`, om ändringen rör `docs/**/*.md` eller `_data/changelog|news|pricelists/`
+- Vid push till `main`, om ändringen rör `docs/**/*.md` eller `_data/news|pricelists/`
 - Manuellt från n8n
 
 En push som bara ändrar tema, arbetsfiler eller CI startar inte om indexeringen.
@@ -15,11 +15,12 @@ En push som bara ändrar tema, arbetsfiler eller CI startar inte om indexeringen
 ## Vad som indexeras
 
 - Markdown under `docs/`
-- JSON-poster i `_data/changelog/`, `_data/news/` och `_data/pricelists/`
+- JSON-poster i `_data/news/` och `_data/pricelists/`
+
+Changelog indexeras inte. Varken mallen `docs/news/changelog.md` eller posterna i `_data/changelog/` läses in. De är releasehistorik och blir brus i sökningen.
 
 De här mallarna indexeras inte, eftersom deras innehåll är Liquid och posterna kommer från JSON:
 
-- `docs/news/changelog.md`
 - `docs/news/whats-new.md`
 - `docs/administration/price-lists.md`
 
@@ -29,9 +30,8 @@ De här mallarna indexeras inte, eftersom deras innehåll är Liquid och postern
 
 Texten delas vid rubriker (`#` till `###`). Rubriken följer med i varje bit. En bit som är längre än 1200 tecken delas vidare, med 150 teckens överlapp. Embeddings skapas med OpenAI `text-embedding-3-small`.
 
-Nyhets-, changelog- och prislistposter får sajtadressen till sin sida:
+Nyhets- och prislistposter får sajtadressen till sin sida:
 
-- `/nyheter/changelog/`
 - `/nyheter/vad-ar-nytt/`
 - `/administration/prislistor/`
 
