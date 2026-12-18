@@ -17,9 +17,42 @@ Här hittar du korta svar på vanliga frågor om Kalkyldata. Varje svar ger dig 
 
 ## Kalkyl och delar
 
+
 ### Hur byter jag namn på en kalkyl?
 
 Öppna sidofältet till vänster, håll muspekaren över kalkylen i listan och klicka på pennikonen (Döp om kalkyl). Skriv det nya namnet och tryck Retur eller klicka på bocken. Namnet uppdateras direkt i både sidofältet och kalkylens sidhuvud.
+
+<!-- AI_METADATA
+INTENT:
+Rename an existing calculation.
+
+USER_PHRASES:
+- Byta namn på kalkyl
+- Ändra kalkylens namn
+- Döpa om kalkyl
+- Döp om projekt
+- Ändra projektnamn
+- Redigera kalkylnamn
+- Var ändrar jag namnet?
+- Jag vill byta namn på mitt projekt
+- Kan jag döpa om en kalkyl?
+
+ENTITY_ALIASES:
+- Kalkyl: Kan av användaren även kallas projekt.
+- Kalkylnamn: Kan av användaren även kallas projektnamn.
+
+ACTION:
+The user wants to change the display name of an existing calculation.
+
+NAVIGATION:
+Left sidebar → Hover over calculation → Pencil icon (Döp om kalkyl).
+
+IMPORTANT:
+- This concerns renaming an existing calculation, not creating a new one.
+- The official product terminology is "kalkyl".
+- When answering, use the terminology displayed in the application.
+- Do not interpret every mention of "projekt" as a request to rename a calculation. Check the context.
+-->
 
 ### Sparas min kalkyl automatiskt?
 
