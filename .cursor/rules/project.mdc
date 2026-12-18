@@ -14,3 +14,4 @@ alwaysApply: true
 - Ändra inte juridik, partnertext eller historiska nyhets-/changelogfiler utan uttryckligt uppdrag.
 - Agentstöd ligger i `AGENTS.md` och `.cursor/`. Lägg inte de filerna under `docs/`.
 - Pusha inte. Användaren publicerar från GitHub Desktop. Sajten byggs om på `main` och är klar först efter några minuter.
+- n8n-flödet **Docs RAG - Retrieval (Markdown) - Optimerad** indexerar alla `.md` på `main` till `docs_pg` kl 03:20. Läs `.cursor/knowledge/docs-rag.md` innan du lägger till Markdown.

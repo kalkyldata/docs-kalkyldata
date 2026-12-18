@@ -12,6 +12,7 @@ App: [kalkyldata.se](https://kalkyldata.se/)
 3. [`.cursor/knowledge/site-map.md`](.cursor/knowledge/site-map.md) — alla sidor, föräldrar och permalänkar
 4. [`.cursor/knowledge/conventions.md`](.cursor/knowledge/conventions.md) — frontmatter, länkar, stil
 5. [`.cursor/knowledge/known-gaps.md`](.cursor/knowledge/known-gaps.md) — kända inkonsekvenser
+6. [`.cursor/knowledge/docs-rag.md`](.cursor/knowledge/docs-rag.md) — nattligt n8n-flöde som indexerar Markdown till Postgres
 
 ## Arbetssätt
 
@@ -50,4 +51,5 @@ Lokal förhandsvisning: `bundle exec jekyll serve` → `http://localhost:4000/do
 ## Vad som inte hör hemma här
 
 - Appkod, API-implementation, kalkylartikel-JSON för biblioteket (`kalkyldata/items`)
-- Agentfiler i `docs/` — de publiceras. Håll dem i `AGENTS.md` och `.cursor/`
+- Agentfiler i `docs/` — de publiceras och kan indexeras av RAG-flödet. Håll interna noter i `AGENTS.md` och `.cursor/`
+- Flödet **Docs RAG - Retrieval (Markdown) - Optimerad** indexerar alla `.md` på `main` kl 03:20. Se `docs-rag.md`
