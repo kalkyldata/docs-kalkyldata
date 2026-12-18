@@ -1,33 +1,44 @@
 # Docs RAG
 
-n8n-flödet **Docs RAG - Retrieval (Markdown) - Optimerad** (`dSqXu7iwfEbEaXpE`) är publicerat och aktivt. Det är kunskapsbasen som läser den här sajtens källfiler och lägger dem i Postgres.
+n8n-flödet **Docs RAG - Retrieval (Markdown) - Optimerad** (`dSqXu7iwfEbEaXpE`) är publicerat och aktivt. Det fyller Postgres-tabellen `public.docs_pg`, som assistenten söker i.
 
-Det läser **Markdown i GitHub-repot** `kalkyldata/docs-kalkyldata` på `main`, inte den färdigrenderade sajten.
+Det läser källfiler på `main` i `kalkyldata/docs-kalkyldata`, inte den färdigrenderade HTML-sajten.
 
-## Körning
+## När det körs
 
-- Schema: varje dag **03:20**
-- Manuell start finns också
-- Senast känt lyckat körningstillfälle: samma dag som den här noten skrevs, ungefär fem timmar före genomgången
+- Varje natt **03:20**, som säkerhetsnät
+- Vid push till `main`, om ändringen rör `docs/**/*.md` eller `_data/changelog|news|pricelists/`
+- Manuellt från n8n
 
-## Steg
+En push som bara ändrar tema, arbetsfiler eller CI startar inte om indexeringen.
 
-1. Skapa om `public.docs_pg_staging` som en kopia av `public.docs_pg`.
-2. Hämta hela filträdet: `GET /repos/kalkyldata/docs-kalkyldata/git/trees/main?recursive=1`.
-3. Behåll varje sökväg som slutar på `.md`. Listan `EXCLUDE` är tom.
-4. För varje fil: hämta commitdatum, hämta filen, läs frontmatter och dela brödtexten i bitar på 1200 tecken med 150 teckens överlapp.
-5. Skapa embeddings med OpenAI `text-embedding-3-small`.
-6. Skriv raderna till `docs_pg_staging`.
-7. När loopen är klar: töm `docs_pg` och kopiera in staging i samma transaktion.
+## Vad som indexeras
 
-En rad innehåller bland annat `content`, `embedding`, `file_path`, `title`, `category`, `permalink`, `github_url`, `site_url` och `frontmatter`.
+- Markdown under `docs/`
+- JSON-poster i `_data/changelog/`, `_data/news/` och `_data/pricelists/`
 
-`site_url` byggs som `https://kalkyldata.github.io/docs-kalkyldata` plus `permalink`. Filer utan `permalink` får `site_url` tom.
+De här mallarna indexeras inte, eftersom deras innehåll är Liquid och posterna kommer från JSON:
 
-## Vad det betyder för det här repot
+- `docs/news/changelog.md`
+- `docs/news/whats-new.md`
+- `docs/administration/price-lists.md`
 
-Varje `.md` som pushas till `main` kan hamna i assistentens kunskapsbas vid nästa nattkörning. Det gäller även `README.md`, `AGENTS.md`, `CONTRIBUTING.md` och `.cursor/knowledge/*.md`.
+`README.md`, `AGENTS.md`, `CONTRIBUTING.md` och `.cursor/` ingår inte.
 
-`.mdc`-regler indexeras inte. De slutar inte på `.md`.
+## Hur texten delas
 
-Lägg inte interna arbetsnoter i `docs/`. De är användardokumentation och indexeras med en publik `site_url`.
+Texten delas vid rubriker (`#` till `###`). Rubriken följer med i varje bit. En bit som är längre än 1200 tecken delas vidare, med 150 teckens överlapp. Embeddings skapas med OpenAI `text-embedding-3-small`.
+
+Nyhets-, changelog- och prislistposter får sajtadressen till sin sida:
+
+- `/nyheter/changelog/`
+- `/nyheter/vad-ar-nytt/`
+- `/administration/prislistor/`
+
+## Hur tabellen byts
+
+1. `docs_pg_staging` skapas som en kopia av `docs_pg`.
+2. Alla valda filer skrivs till staging.
+3. `docs_pg` töms och fylls från staging i samma transaktion.
+
+Den gamla kunskapsbasen ligger kvar tills den nya är färdig.

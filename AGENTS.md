@@ -52,4 +52,4 @@ Lokal förhandsvisning: `bundle exec jekyll serve` → `http://localhost:4000/do
 
 - Appkod, API-implementation, kalkylartikel-JSON för biblioteket (`kalkyldata/items`)
 - Agentfiler i `docs/` — de publiceras och kan indexeras av RAG-flödet. Håll interna noter i `AGENTS.md` och `.cursor/`
-- Flödet **Docs RAG - Retrieval (Markdown) - Optimerad** indexerar alla `.md` på `main` kl 03:20. Se `docs-rag.md`
+- Flödet **Docs RAG - Retrieval (Markdown) - Optimerad** indexerar användardokumentationen i `docs/` och poster i `_data`. Se `docs-rag.md`
