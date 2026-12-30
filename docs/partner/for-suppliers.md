@@ -4,7 +4,7 @@ title: "För leverantörer och partners"
 parent: "Partner och B2B"
 nav_order: 1
 permalink: /partner/for-leverantorer/
-description: "Gör det enklare för kunderna att räkna på installationer med era produkter. En knapp på produktsidan räcker. Länken fungerar utan partner-id."
+description: "Gör det enklare för kunderna att räkna på installationer med era produkter. En länk på produktsidan räcker. Länken fungerar utan partner-id."
 category: "partner"
 tags: ["leverantör", "partner", "E-nummer", "kalkylartikel", "leverantörslänk"]
 audience: "user"
@@ -12,13 +12,13 @@ audience: "user"
 
 # För leverantörer och partners
 
-Gör det enklare för era kunder att räkna på installationer med era produkter. Med en knapp på produktsidan kan kunden gå direkt till Kalkyldata, välja en passande kalkylartikel som innehåller er produkt och lägga till den i sin kalkyl.
+Gör det enklare för era kunder att räkna på installationer med era produkter. Med en länk eller knapp på produktsidan kan kunden gå direkt till Kalkyldata, välja en passande kalkylartikel som innehåller er produkt och lägga till den i sin kalkyl.
 
 Det räcker med en vanlig länk. Ni behöver inget API och inga prisfiler.
 
 ## Så fungerar det för kunden
 
-1. Kunden klickar på **Lägg till i Kalkyldata** på er produktsida.
+1. Kunden klickar på länken eller knappen på er produktsida.
 2. Kalkyldata visar kalkylartiklar som innehåller produkten.
 3. Kunden väljer en passande kalkylartikel.
 4. Kunden loggar in om det behövs och väljer kalkyl och del.
@@ -44,15 +44,13 @@ Kalkyldata använder kundens egna rabattbrev för att beräkna materialpriser. P
 
 Läs mer om [materialpriser]({{ "/anvandarguide/kalkyl/materialpriser/" | relative_url }}).
 
-## Lägg till knappen på er webbplats
+## Lägg till länken på er webbplats
 
 Grundlänken fungerar utan partner-id. Partner-id behövs bara om ni vill följa upp användningen efter överenskommelse med Kalkyldata.
 
-Använd följande knapptext:
+Ni kan använda en vanlig textlänk eller en knapp. Texten väljer ni själva. Ett tydligt förslag är **Lägg till i Kalkyldata**.
 
-**Lägg till i Kalkyldata**
-
-Knappens länk ska innehålla produktens E-nummer.
+Länken ska innehålla produktens E-nummer.
 
 ### Exempel med en produkt
 
@@ -60,13 +58,23 @@ Knappens länk ska innehålla produktens E-nummer.
 https://kalkyldata.se/lagg-till?v=1&art=1817161
 ```
 
-### Exempel med fyra produkter
+### HTML för en textlänk
 
-Ange antalet efter E-numret, separerat med kolon.
-
-```text
-https://kalkyldata.se/lagg-till?v=1&art=1817161:4
+```html
+<a href="https://kalkyldata.se/lagg-till?v=1&art=1817161">
+  Lägg till i Kalkyldata
+</a>
 ```
+
+### HTML för en knapp
+
+```html
+<a href="https://kalkyldata.se/lagg-till?v=1&art=1817161" class="button">
+  Lägg till i Kalkyldata
+</a>
+```
+
+Byt texten mot den formulering som passar er webbplats, till exempel `Räkna på installationen`. Klassen `button` är bara ett exempel. Använd den stil som redan finns på er webbplats.
 
 ### Parametrar
 
@@ -74,12 +82,24 @@ https://kalkyldata.se/lagg-till?v=1&art=1817161:4
 | --- | --- |
 | `v=1` | Obligatorisk. Anger version av länkformatet. |
 | `art` | Obligatorisk. Produktens E-nummer, till exempel `1817161`. Använd produktens E-nummer, inte ett id för en kalkylartikel. |
-| `:antal` | Valfritt. Antal produkter, från `1` till `999`. Standardvärdet är `1`. |
+| `:antal` | Valfritt. Antal produkter, från `1` till `999`. Om antalet utelämnas används `1`. |
 | `partner` | Valfritt. Används om ni har fått ett partner-id från Kalkyldata. |
 
-På en vanlig produktsida räcker det att skicka E-numret. Om kunden redan har valt ett antal på er webbplats kan ni skicka med antalet.
+### Antal i länken
 
-### Hur antalet beräknas
+På en vanlig produktsida behövs oftast inget antal. Då räcker E-numret, och Kalkyldata utgår från `1` produkt.
+
+Skicka med antal bara om kunden redan har valt ett antal på er webbplats, till exempel i en varukorg för samma produkt. Ange antalet efter E-numret, separerat med kolon:
+
+```text
+https://kalkyldata.se/lagg-till?v=1&art=1817161:4
+```
+
+```html
+<a href="https://kalkyldata.se/lagg-till?v=1&art=1817161:4">
+  Lägg till i Kalkyldata
+</a>
+```
 
 Antalet i länken avser produkter, inte kalkylartiklar. Om en kalkylartikel innehåller flera exemplar av produkten räknar Kalkyldata om antalet kalkylartiklar uppåt och visar resultatet för kunden.
 
@@ -88,7 +108,7 @@ Antalet i länken avser produkter, inte kalkylartiklar. Om en kalkylartikel inne
 Länken behöver bara innehålla:
 
 - E-nummer
-- antal, om kunden har valt ett antal
+- antal, om kunden redan har valt ett antal
 - partner-id, om ni har fått ett sådant
 
 Skicka inte produktnamn, priser, bilder eller personuppgifter via länken.
@@ -122,9 +142,8 @@ Det finns ingen partnerportal. Informationen används inte som underlag för fak
 Börja gärna med ett mindre urval produkter.
 
 1. Välj några produkter med E-nummer.
-2. Bestäm var knappen ska placeras på produktsidorna.
-3. Kontrollera om kunden kan välja antal på produktsidan.
-4. Testa länkarna innan de publiceras.
+2. Bestäm var länken eller knappen ska placeras på produktsidorna.
+3. Testa länkarna innan de publiceras.
 
 Välj gärna både produkter som redan har kalkylartiklar och produkter där kunden behöver hjälp av AI-agenten.
 
