@@ -76,6 +76,8 @@ https://kalkyldata.se/lagg-till?v=1&art=1817161
 
 Byt texten mot den formulering som passar er webbplats, till exempel `Räkna på installationen`. Klassen `button` är bara ett exempel. Använd den stil som redan finns på er webbplats.
 
+Fler förslag på länkar, knappar och antal finns på [CodePen](https://codepen.io/editor/trep-kalkyl/pen/01a2c6c4-2305-7a54-9e6a-7cf6c07534ab). Där kan ni prova exemplen och kopiera HTML.
+
 ### Parametrar
 
 | Parameter | Beskrivning |
