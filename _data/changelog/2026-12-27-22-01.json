@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-27",
+  "title": "Smidigare gästkalkyler och tydligare summeringar",
+  "description": "### 🎉 Nya funktioner\n- **Klickbar totalsumma i mobilen:** Tryck på totalremsan för att se summeringen när du arbetar på mobilen.\n\n### 🚀 Förbättringar\n- **Gästkalkyler finns kvar efter omladdning:** Fortsätt arbeta i din gästkalkyl även om du laddar om sidan. Kalkylen förs inte automatiskt över till ett konto.\n- **Summeringar följer din vy:** Den översta summeringsraden anpassas efter sökning och filter, så att du lättare ser summan för det du valt att visa.\n- **Tydligare listor och hjälptexter:** Raden du arbetar med markeras, knapparna är mer enhetliga och hjälptexten är större och lättare att läsa.\n- **Ett mer följsamt gränssnitt:** Mjuka rörelser vid bland annat knapptryck och uppdaterade summor gör det tydligare när något händer.\n- **Förfinad upplevelse:** Kalkyltabellen, sidofältet och chattknappen har putsats. Sidan som visas när en adress inte hittas är nu på svenska.\n\n### 🐛 Buggfixar\n- **Dubblerad summering borttagen:** En extra summering vid Lägg till del visas inte längre."
+}
