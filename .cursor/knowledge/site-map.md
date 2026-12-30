@@ -154,6 +154,15 @@ Prislistor renderar `_data/pricelists/`.
 
 Parallella källtexter: `docs/legal/*.txt`.
 
+## Partner — parent `Partner och B2B`
+
+Avsnitt: `docs/partner/index.md` → `/partner/` (nav 10)
+
+| Fil | Titel | nav | Permalink |
+| --- | --- | --- | --- |
+| `docs/partner/for-suppliers.md` | För leverantörer och partners | 1 | `/partner/for-leverantorer/` |
+| `docs/partner/data-services.md` | Datatjänster, API och MCP | 2 | `/partner/datatjanster/` |
+
 ## Bilder
 
 | Fil | Används på |

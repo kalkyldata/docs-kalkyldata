@@ -23,6 +23,6 @@ README pekar både på `kalkyldata.github.io/docs-kalkyldata/` och `docs.kalkyld
 
 ## Produktpåståenden att inte hitta på
 
-Partner-sidan beskriver API, MCP-verktyg, CDN och SLA. Behandla det som publicerad partnertext. Utöka inte listan med påhittade endpoints.
+Sidan Datatjänster, API och MCP beskriver API, MCP-verktyg, CDN och SLA. Behandla det som publicerad partnertext. Utöka inte listan med påhittade endpoints.
 
 Avancerat API: åtkomst ges efter förfrågan. Det finns inget självbetjäningsflöde för API-nycklar i appen.
